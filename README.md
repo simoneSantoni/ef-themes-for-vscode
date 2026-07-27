@@ -15,7 +15,7 @@ The theme carries the original palette across:
 Clone this repository into your VS Code extensions directory:
 
 ```sh
-git clone https://github.com/OWNER/ef-elea-light-vscode.git \
+git clone https://github.com/simoneSantoni/ef-elea-light-vscode.git \
   ~/.vscode/extensions/local.ef-elea-light-1.0.0
 ```
 
