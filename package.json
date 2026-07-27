@@ -1,0 +1,22 @@
+{
+  "name": "ef-elea-light",
+  "displayName": "Ef Elea Light",
+  "description": "A VS Code theme based on the Emacs ef-elea-light palette.",
+  "version": "1.0.0",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Ef Elea Light",
+        "uiTheme": "vs",
+        "path": "./themes/ef-elea-light-color-theme.json"
+      }
+    ]
+  }
+}
