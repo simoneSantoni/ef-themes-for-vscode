@@ -1,43 +1,60 @@
-# Ef Elea Light for VS Code
+# Ef Themes for VS Code
 
-A light Visual Studio Code theme based on Protesilaos Stavrou's
-[`ef-elea-light`](https://protesilaos.com/emacs/ef-themes) Emacs theme.
+All 38 light and dark themes from Protesilaos Stavrou's
+[`ef-themes`](https://github.com/protesilaos/ef-themes), adapted for Visual
+Studio Code.
 
-The theme carries the original palette across:
+The port carries each upstream palette across:
 
 - editor syntax and semantic highlighting;
 - the workbench, sidebars, panels, tabs, and status bar;
 - diagnostics, search results, selections, and diffs;
 - the integrated terminal's 16 ANSI colors.
 
+This includes the Ef Arbutus, Arcadia, Atlantis, Autumn, Bio, Cherie, Cyprus,
+Dark, Day, Deuteranopia, Dream, Duo, Eagle, Elea, Fig, Frost, Kassio, Light,
+Maris, Melissa, Night, Orange, Owl, Reverie, Rosa, Spring, Summer, Symbiosis,
+Trio, Tritanopia, and Winter families. Open **Preferences: Color Theme** and
+search for `Ef` to browse them.
+
 ## Local installation
 
 Clone this repository into your VS Code extensions directory:
 
 ```sh
-git clone https://github.com/simoneSantoni/ef-elea-light-vscode.git \
-  ~/.vscode/extensions/local.ef-elea-light-1.0.0
+git clone https://github.com/simoneSantoni/ef-themes-for-vscode.git \
+  ~/.vscode/extensions/local.ef-themes-for-vscode-2.0.0
 ```
 
-Restart VS Code, open **Preferences: Color Theme**, and select
-**Ef Elea Light**.
+Restart VS Code, then select any Ef theme from **Preferences: Color Theme**.
 
 ## Development
 
-The complete theme is in
-[`themes/ef-elea-light-color-theme.json`](themes/ef-elea-light-color-theme.json).
-After changing it, use **Developer: Reload Window** in VS Code to preview the
-result.
+The generated themes live in [`themes/`](themes/). Their shared VS Code layout
+is in [`src/theme-template.json`](src/theme-template.json), while the imported
+upstream colors and semantic mappings are in
+[`src/palettes.json`](src/palettes.json).
 
-The source palette is documented in the upstream Ef Themes project. Keep color
-changes tied to palette roles where possible so that the VS Code and Emacs
-themes remain visually consistent.
+Regenerate and verify them with:
+
+```sh
+python3 scripts/generate_themes.py
+python3 scripts/generate_themes.py --check
+```
+
+To update from a local checkout of upstream Ef Themes, run:
+
+```sh
+python3 scripts/import_palettes.py /path/to/ef-themes
+python3 scripts/generate_themes.py
+```
+
+The palette import records the exact upstream Git commit for traceability.
 
 ## Attribution
 
-Ef Themes and the original ef-elea-light design are by Protesilaos Stavrou.
-This port is independently maintained and is not an official Ef Themes
-distribution.
+Ef Themes and the original designs are by Protesilaos Stavrou. This port is
+independently maintained and is not an official Ef Themes distribution.
 
 ## License
 
