@@ -2,8 +2,8 @@
   "name": "ef-themes-for-vscode",
   "displayName": "Ef Themes for VS Code",
   "description": "All Ef Themes for VS Code, based on Protesilaos Stavrou's Emacs palettes.",
-  "version": "2.0.0",
-  "publisher": "local",
+  "version": "2.0.1",
+  "publisher": "simonesantoni",
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -207,5 +207,11 @@
         "path": "./themes/ef-winter-color-theme.json"
       }
     ]
-  }
+  },
+  "icon": "icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/simoneSantoni/ef-themes-for-vscode.git"
+  },
+  "license": "MIT"
 }
