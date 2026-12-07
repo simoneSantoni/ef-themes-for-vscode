@@ -60,3 +60,7 @@ independently maintained and is not an official Ef Themes distribution.
 
 This VS Code port is available under the MIT License. Ef Themes is distributed
 under the GNU General Public License; see the upstream project for its terms.
+
+## Support
+
+If you enjoy these themes, you can [buy me a coffee](https://buymeacoffee.com/simone4) to support maintenance and improvements.
